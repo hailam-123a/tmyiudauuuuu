@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Love</title>
+
+  <style>
+    body{
+      margin:0;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:black;
+      overflow:hidden;
+      font-family:Arial;
+      flex-direction:column;
+    }
+
+    .text{
+      color:pink;
+      font-size:40px;
+      font-weight:bold;
+      animation: glow 2s infinite alternate;
+      text-align:center;
+      margin-bottom:40px;
+    }
+
+    @keyframes glow{
+      from{
+        text-shadow:0 0 10px pink;
+      }
+      to{
+        text-shadow:0 0 30px red;
+      }
+    }
+
+    .heart{
+      position:relative;
+      width:300px;
+      height:300px;
+      background:red;
+      transform:rotate(-45deg);
+      animation: beat 1s infinite;
+    }
+
+    .heart::before,
+    .heart::after{
+      content:"";
+      position:absolute;
+      width:300px;
+      height:300px;
+      background:red;
+      border-radius:50%;
+    }
+
+    .heart::before{
+      top:-150px;
+      left:0;
+    }
+
+    .heart::after{
+      left:150px;
+      top:0;
+    }
+
+    @keyframes beat{
+      0%{
+        transform:rotate(-45deg) scale(1);
+      }
+      50%{
+        transform:rotate(-45deg) scale(1.1);
+      }
+      100%{
+        transform:rotate(-45deg) scale(1);
+      }
+    }
+
+    .heart img{
+      position:absolute;
+      width:180px;
+      height:180px;
+      object-fit:cover;
+      border-radius:20px;
+      top:60px;
+      left:60px;
+      transform:rotate(45deg);
+      z-index:10;
+      border:5px solid white;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="text">
+    ANH YÊU TRÀ MY RẤT NHIỀU ❤️<br>
+    ANH MUỐN CƯỚI EM LÀM VỢ
+  </div>
+
+  <div class="heart">
+    <img src="ten-anh.jpg" alt="">
+  </div>
+
+</body>
+</html>
